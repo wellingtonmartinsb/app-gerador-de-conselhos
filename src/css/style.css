@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+:root {
+    --cor-do-texto: hsl(193, 38%, 86%);
+    --cor-do-botão-card-texto: hsl(150, 100%, 66%);
+    --cor-do-card: hsl(217, 19%, 24%);
+    --cor-de-fundo: hsl(218, 23%, 16%);
+}
+
+html,body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background-color: var(--cor-de-fundo);
+    font-family: "Manrope", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+}
+
+.card-title {
+    color: var(--cor-do-botão-card-texto);
+    letter-spacing: 3px;
+    font-size: 9px;
+    padding-top: 30px;
+    
+}
+
+.card-desktop{
+    background-color: var(--cor-do-card);
+    height: 210px;
+    max-width: 330px;
+    border-radius: 10px;
+    
+    /* display: flex; */
+    flex-direction: column;
+    /* justify-content: space-between; */
+    align-items: center;
+}
+
+.card-info {
+    color: var(--cor-do-texto);
+    padding: 1em;
+    font-weight: 600;
+    font-size: 18px; 
+}
+
+.image-desk {
+    max-width: 90%;
+    margin-top: 5px;
+    height: auto;
+    /* margin-bottom: 23px; */
+}
+/* nunca vai ultrapassar a largura do main */
+/* mantém a proporção da imagem ao encolher*/
+
+.card-botao {
+   background-color: var(--cor-do-botão-card-texto);
+   width: 50px;
+   height: 50px;
+   border-radius: 50%;
+   border: none;
+   transform: translate(0px, 10px);
+   margin-top: 1px;
+}
+
+.card-botao img {
+    width: 20px;
+    transform: translateY(3px);
+}
+
+@media (max-width: 576px) {
+    .card-desktop {
+        max-width: 300px;
+        height: 280px;
+        padding: 10px;
+
+    }
+
+    .card-info {
+        font-size: 20px;
+        
+    }
+
+    .card-botao {
+        margin-top: 17px;
+    }
+
+}
+
+
